@@ -10,5 +10,10 @@
       "js": ["unfuck.js"],
       "run_at": "document_idle"
     }
-  ]
+  ],
+  "icons": {
+    "32": "icons/usable-32.png",
+    "48": "icons/usable-48.png",
+    "128": "icons/usable-128.png"
+  }
 }
