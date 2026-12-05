@@ -3,7 +3,6 @@
   "name": "Make Reddit Usable",
   "version": "1.0",
   "description": "Removes all the annoying shit on the page so that you can actually use reddit",
-  "permissions": ["activeTab", "scripting"],
   "content_scripts": [
     {
       "matches": ["*://*.reddit.com/*"],
